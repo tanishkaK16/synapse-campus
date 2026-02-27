@@ -1,0 +1,20 @@
+{
+    "users": [
+        {"name": "Aarav Sharma", "role": "student", "email": "aarav@campus.edu"},
+        {"name": "Priya Patel", "role": "student", "email": "priya@campus.edu"},
+        {"name": "Rahul Kulkarni", "role": "student", "email": "rahul@campus.edu"},
+        {"name": "Admin User", "role": "admin", "email": "admin@campus.edu"}
+    ],
+    "subjects": ["Data Structures", "DBMS", "Operating Systems", "Computer Networks", "Machine Learning"],
+    "equipment": [
+        {"name": "Oscilloscope", "status": "available"},
+        {"name": "Function Generator", "status": "issued", "issued_to": "Rahul Kulkarni"},
+        {"name": "Multimeter", "status": "available"},
+        {"name": "Arduino Kit", "status": "issued", "issued_to": "Aarav Sharma"}
+    ],
+    "resources": [
+        {"name": "Electronics Lab", "location": "Block A", "floor": "2nd Floor"},
+        {"name": "Computer Science Lab", "location": "Block B", "floor": "1st Floor"},
+        {"name": "Central Library", "location": "Main Building", "floor": "Ground Floor"}
+    ]
+}
